@@ -208,3 +208,6 @@ the jsonv2 equivalent of v1's `json.SyntaxError`).
 - All production `encoding/json/v2` marshals pass `json.Deterministic(true)` (policy mirrors go-finding's `json.go`
   marshalOpts). Non-deterministic map keys silently defeat `WriteIfChanged` idempotency — the 2026-09-22 audit caught
   exactly that in `SaveJSON`. Any new jsonv2 output path gets the option on day one.
+
+- Plain `buildflow` is the canonical gate (`--dry-run --verbose` first); never overlap two
+  full BuildFlow runs (SQLITE_BUSY on every checkpoint).
