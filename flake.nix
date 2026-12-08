@@ -62,7 +62,7 @@
       go-standard = {
         pname = "linter-autoconfigure-sdk";
         src = trackedSrc;
-        vendorHash = "sha256-+IcileNC5pSx0JLLc+Vuo30SZcjdwHhZ0o0YujUPmKU=";
+        vendorHash = "sha256-GvZQxvgJJM77uN8u9+qc9IIdig83Qm3Lec+TZuUCeH4=";
         description = "Shared foundation for linter auto-configuration tools";
 
         # go.mod floor is `go 1.27`; the module default (go_1_26 = 1.26.7)
