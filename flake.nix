@@ -24,7 +24,7 @@
     };
 
     go-atomic-write = {
-      url = "github:LarsArtmann/go-atomic-write?ref=refs/tags/v0.6.2";
+      url = "github:LarsArtmann/go-atomic-write?ref=v0.7.0";
       flake = false;
     };
     go-finding = {

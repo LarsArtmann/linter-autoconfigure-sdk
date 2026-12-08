@@ -44,16 +44,16 @@
     "go-atomic-write": {
       "flake": false,
       "locked": {
-        "lastModified": 1793809876,
-        "narHash": "sha256-HWwlbRGSbaD13Jr6ax+TrmjsWNHSut/GNqEPSGcvaoA=",
+        "lastModified": 1795396165,
+        "narHash": "sha256-6anCtl2rY0OrCb2xr2nRiGY90mIo3HOOEFPSDS00G7U=",
         "owner": "LarsArtmann",
         "repo": "go-atomic-write",
-        "rev": "196e9c57ad39cac5249fa2d0f46700dc2cb0bed5",
+        "rev": "6f61a703fe9733225345d9fe486a2d07ce2c281a",
         "type": "github"
       },
       "original": {
         "owner": "LarsArtmann",
-        "ref": "refs/tags/v0.6.2",
+        "ref": "v0.7.0",
         "repo": "go-atomic-write",
         "type": "github"
       }
